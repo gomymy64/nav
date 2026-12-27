@@ -1,0 +1,70 @@
+﻿НАВЬ. Авторы звуков и голосов
+
+Голоса героев: ElevenLabs, https://elevenlabs.io
+Часть звуков: Sonniss Game Audio GDC Bundle, https://sonniss.com/gameaudiogdc
+Движок: three.js, https://threejs.org
+
+Звуки в игре, лицензия CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. Записи обрезаны, обработаны и смешаны с другими.
+Tearing_rotten_wood_4.wav - AlienXXX - https://freesound.org/s/132399/
+Tearing_rotten_wood_6a.wav - AlienXXX - https://freesound.org/s/132408/
+Frozen Lake Ice and Water Sounds Untouched Omni RAW.wav - Andrew5DMII - https://freesound.org/s/146422/
+ceramic dishes.wav - calopa310 - https://freesound.org/s/186419/
+Concrete block hitting the ground.flac - CGEffex - https://freesound.org/s/93959/
+Church Bell - CosmicEmbers - https://freesound.org/s/160689/
+Big Splash.wav - darcydunes - https://freesound.org/s/273834/
+Bubbles_cam.wav - digifishmusic - https://freesound.org/s/68312/
+Fire Spell 01.wav - DiscoverSound / DiscoveryME - https://freesound.org/s/275608/
+Creaking Wooden Door - 0004 - DWOBoyle / D W - https://freesound.org/s/137141/
+Creaking Wooden Door - 0002 - DWOBoyle / D W - https://freesound.org/s/137143/
+Effect-LeatherSqueak-003.wav - DWOBoyle / D W - https://freesound.org/s/145032/
+Door-Wooden-Squeak-0009.wav - DWOBoyle / D W - https://freesound.org/s/151994/
+Door-Wooden-Squeak-0007.wav - DWOBoyle / D W - https://freesound.org/s/151996/
+Monster breathing 2 - giddster - https://freesound.org/s/400150/
+Designed Fire - Impacts - Complex - GregorQuendel - https://freesound.org/s/421881/
+Men Shouting Hey.wav - Jace - https://freesound.org/s/57204/
+Falling logs 01 - Jagadamba - https://freesound.org/s/258042/
+walk-mud01.wav - JanKoehl - https://freesound.org/s/85604/
+Pipe Organ C1 note - jebb - https://freesound.org/s/205743/
+Pipe Organ G3 note (Trompette8 stop) - jebb - https://freesound.org/s/205846/
+creaking sailing boat.wav - jimsim - https://freesound.org/s/411087/
+Window tap with loose glass - johnaudiotech - https://freesound.org/s/346715/
+Breaking wood - jorickhoofd - https://freesound.org/s/178658/
+Sad cry 10 - jorickhoofd - https://freesound.org/s/180309/
+Sad cry 9 - jorickhoofd - https://freesound.org/s/180312/
+Sad cry 8 - jorickhoofd - https://freesound.org/s/180313/
+Accordion C diminished chord.wav - juskiddink - https://freesound.org/s/120688/
+Accordion C minor chord.wav - juskiddink - https://freesound.org/s/120690/
+Fire Torch_whoosh 1 (medium speed).wav - kev_durr - https://freesound.org/s/426208/
+Fire Torch_Whoosh 2(medium speed).wav - kev_durr - https://freesound.org/s/426209/
+choir Amen 01 140928.wav - klankbeeld - https://freesound.org/s/251475/
+Bump against metal plate 01 170704_1197.wav - klankbeeld - https://freesound.org/s/396940/
+Bump against metal plate 02 170704_1197.wav - klankbeeld - https://freesound.org/s/400832/
+Bump against metal plate 03 170704_1197.wav - klankbeeld - https://freesound.org/s/403313/
+Water_Bubbles_Bassy.wav - kMoon - https://freesound.org/s/90794/
+SHOTGUN_BERETTA_SHOT_01.wav - LilMati / Mattix - https://freesound.org/s/405504/
+accordion-dfa_44100.wav - LQ_ - https://freesound.org/s/368566/
+cups dishes kitchen close rattling shaking tinkling earthquake vari M. - LudwigMueller / luiiiiiiii - https://freesound.org/s/329557/
+RIFLE_GUN_TIKKA_T3_TACTICAL_SHOT_03.wav - Mattix145 - https://freesound.org/s/371548/
+Floor Squeak Mid-Side_Wooden Floor.wav - msantoro11 - https://freesound.org/s/351122/
+knives_axes_swords_ring_effect.wav - mshahen - https://freesound.org/s/267547/
+Dishes 1.aif - MWLANDI - https://freesound.org/s/85806/
+Crowd Chanting HEY - pipjmalt - https://freesound.org/s/416507/
+Magic Wand Glitter - qubodup - https://freesound.org/s/211624/
+crystal_glass.wav - reinsamba - https://freesound.org/s/35631/
+Heavy Impacts - RICHERlandTV - https://freesound.org/s/232358/
+Elephant-Grognement.aif - roubignolle - https://freesound.org/s/35142/
+Toad Thailand single CROAK 2 - rubekolo - https://freesound.org/s/393510/
+Tree stump breaks and falls.wav - speedygonzo - https://freesound.org/s/257650/
+creaking door_3.mp3 - suhral - https://freesound.org/s/346154/
+pottery-cacharros.wav - suzenako - https://freesound.org/s/320909/
+strong_wind2.mp3 - Taira Komori - https://freesound.org/s/213036/
+horn_tone_A3.wav - TaranP - https://freesound.org/s/362183/
+horn_tone_F3.wav - TaranP - https://freesound.org/s/362186/
+horn_tone_Bb2.wav - TaranP - https://freesound.org/s/362190/
+horn_tone_D3.wav - TaranP - https://freesound.org/s/362193/
+horn_tone_C4.wav - TaranP - https://freesound.org/s/362194/
+BEARBreath_03.wav - tbsounddesigns / tberger2168 - https://freesound.org/s/416849/
+BEARGrowl_05.wav - tbsounddesigns / tberger2168 - https://freesound.org/s/416862/
+Breaking Stick 2 - wchrapcynski / theshaggyfreak - https://freesound.org/s/278875/
+Puuovi narisee / A wooden door creaks and squeaks, a short creak. - YleArkisto - https://freesound.org/s/268238/
+Astioita ja lasia rikki / Glass, dishes, tableware break, table or a c - YleArkisto - https://freesound.org/s/347496/
